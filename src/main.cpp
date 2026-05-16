@@ -106,7 +106,7 @@ int main() {
 
     // output
     std::string final_text(decrypted_text.begin(), decrypted_text.end());
-    std::cout << "Success! Decrypted Text:\n> " << final_text << std::endl;
+    std::cout << "Decrypted Text:\n> " << final_text << std::endl;
 
     return 0;
 }
